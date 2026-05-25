@@ -1,0 +1,11 @@
+modelo,tipo,accuracy,precision,recall,f1
+SVM + TF-IDF,Tradicional,0.9559,0.9577,0.9536,0.9553
+Logistic Regression,Tradicional,0.9288,0.9311,0.9261,0.9272
+Random Forest + TF-IDF,Tradicional,0.9051,0.9115,0.9068,0.9069
+BiLSTM,Deep Learning,0.861,0.8726,0.8629,0.8633
+BiGRU,Deep Learning,0.8678,0.8672,0.8669,0.8658
+BETO,Transformer,0.9593,0.961,0.9603,0.9602
+BERTIN-RoBERTa,Transformer,0.9559,0.9506,0.9621,0.9556
+XLM-RoBERTa,Transformer,0.9695,0.9624,0.9741,0.9675
+mBERT,Transformer,0.9593,0.9621,0.976,0.9681
+Ensemble (ponderado),Ensemble,0.9729,0.9702,0.9797,0.9746

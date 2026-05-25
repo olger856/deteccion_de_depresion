@@ -1,0 +1,66 @@
+{
+  "validation_timestamp": "2026-05-24T20:39:12.325447",
+  "total_samples": 252,
+  "total_classes": 9,
+  "expected_classes": 9,
+  "samples_per_class": {
+    "disminucion_capacidad_pensar": {
+      "class_id": 0,
+      "count": 28,
+      "min_required": 20,
+      "status": "✓ OK"
+    },
+    "sentimientos_inutilidad": {
+      "class_id": 1,
+      "count": 28,
+      "min_required": 20,
+      "status": "✓ OK"
+    },
+    "perder_interes_placer": {
+      "class_id": 2,
+      "count": 28,
+      "min_required": 20,
+      "status": "✓ OK"
+    },
+    "perdida_energia": {
+      "class_id": 3,
+      "count": 28,
+      "min_required": 20,
+      "status": "✓ OK"
+    },
+    "mal_humor": {
+      "class_id": 4,
+      "count": 28,
+      "min_required": 20,
+      "status": "✓ OK"
+    },
+    "agitacion_retraso_psicomotor": {
+      "class_id": 5,
+      "count": 28,
+      "min_required": 20,
+      "status": "✓ OK"
+    },
+    "trastorno_sueno": {
+      "class_id": 6,
+      "count": 28,
+      "min_required": 20,
+      "status": "✓ OK"
+    },
+    "tendencias_suicidas": {
+      "class_id": 7,
+      "count": 28,
+      "min_required": 20,
+      "status": "✓ OK"
+    },
+    "trastorno_peso": {
+      "class_id": 8,
+      "count": 28,
+      "min_required": 20,
+      "status": "✓ OK"
+    }
+  },
+  "length_violations": [],
+  "missing_classes": [],
+  "warnings": [],
+  "passed": true
+}

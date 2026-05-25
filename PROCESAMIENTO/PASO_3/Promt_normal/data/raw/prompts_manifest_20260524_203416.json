@@ -1,0 +1,97 @@
+{
+  "experiment": "synthetic_phq9_normal_class_v1",
+  "created_at": "2026-05-24T20:34:16.515734",
+  "total_prompts": 9,
+  "prompts": [
+    {
+      "class_id": 0,
+      "class_name": "disminucion_capacidad_pensar",
+      "class_label": "Disminución de la capacidad para pensar",
+      "phq9_item": "Dificultad para concentrarse",
+      "prompt_file": "prompts\\clase_0_disminucion_capacidad_pensar.txt",
+      "prompt_text": "Tengo este tweet relacionado con un síntoma de depresión:\n\n\"Claro porque la gente está dispersa de pensamiento\"\n\nGenera 28 oraciones en español con el sentimiento completamente opuesto: que expresen claridad mental, concentración, enfoque y bienestar cognitivo. Usa un estilo informal y natural, como si fueran publicaciones reales en redes sociales. Varía la longitud (algunas cortas, otras un poco más largas). No uses numeración, solo escribe una oración por línea.",
+      "loaded_at": "2026-05-24T20:34:16.442452",
+      "char_count": 468
+    },
+    {
+      "class_id": 1,
+      "class_name": "sentimientos_inutilidad",
+      "class_label": "Sentimientos de inutilidad",
+      "phq9_item": "Sentimientos de inutilidad o culpa excesiva",
+      "prompt_file": "prompts\\clase_1_sentimientos_inutilidad.txt",
+      "prompt_text": "Tengo este tweet relacionado con un síntoma de depresión:\n\n\"Me he fallado a mí mismo al confiar en que ellos fueran leales\"\n\nGenera 28 oraciones en español con el sentimiento completamente opuesto: que expresen autoestima, orgullo personal, seguridad en uno mismo y satisfacción con las relaciones. Usa un estilo informal y natural, como si fueran publicaciones reales en redes sociales. Varía la longitud. No uses numeración, solo escribe una oración por línea.",
+      "loaded_at": "2026-05-24T20:34:16.450955",
+      "char_count": 462
+    },
+    {
+      "class_id": 2,
+      "class_name": "perder_interes_placer",
+      "class_label": "Perder interés o placer en actividades",
+      "phq9_item": "Poco interés o placer en hacer cosas",
+      "prompt_file": "prompts\\clase_2_perder_interes_placer.txt",
+      "prompt_text": "Tengo este tweet relacionado con un síntoma de depresión:\n\n\"Estoy harto no puedo dormir y nadie me habla\"\n\nGenera 28 oraciones en español con el sentimiento completamente opuesto: que expresen entusiasmo, ganas de hacer actividades, disfrute del tiempo libre y conexión social positiva. Usa un estilo informal y natural, como si fueran publicaciones reales en redes sociales. Varía la longitud. No uses numeración, solo escribe una oración por línea.",
+      "loaded_at": "2026-05-24T20:34:16.458954",
+      "char_count": 450
+    },
+    {
+      "class_id": 3,
+      "class_name": "perdida_energia",
+      "class_label": "Pérdida de energía",
+      "phq9_item": "Cansancio o poca energía",
+      "prompt_file": "prompts\\clase_3_perdida_energia.txt",
+      "prompt_text": "Tengo este tweet relacionado con un síntoma de depresión:\n\n\"El intercambio de decepciones cansa el alma y el corazón Me rindo\"\n\nGenera 28 oraciones en español con el sentimiento completamente opuesto: que expresen energía, vitalidad, motivación y ganas de afrontar el día. Usa un estilo informal y natural, como si fueran publicaciones reales en redes sociales. Varía la longitud. No uses numeración, solo escribe una oración por línea.",
+      "loaded_at": "2026-05-24T20:34:16.468965",
+      "char_count": 436
+    },
+    {
+      "class_id": 4,
+      "class_name": "mal_humor",
+      "class_label": "Mal humor / Disforia",
+      "phq9_item": "Sentirse deprimido o sin esperanza",
+      "prompt_file": "prompts\\clase_4_mal_humor.txt",
+      "prompt_text": "Tengo este tweet relacionado con un síntoma de depresión:\n\n\"Cuántas mentiras hemos dicho diciendo que estamos bien cuando en nuestro interior hay mil angustias\"\n\nGenera 28 oraciones en español con el sentimiento completamente opuesto: que expresen buen humor, alegría genuina, paz interior y bienestar emocional. Usa un estilo informal y natural, como si fueran publicaciones reales en redes sociales. Varía la longitud. No uses numeración, solo escribe una oración por línea.",
+      "loaded_at": "2026-05-24T20:34:16.478802",
+      "char_count": 476
+    },
+    {
+      "class_id": 5,
+      "class_name": "agitacion_retraso_psicomotor",
+      "class_label": "Agitación o retraso psicomotor",
+      "phq9_item": "Moverse o hablar tan despacio que los demás lo notan",
+      "prompt_file": "prompts\\clase_5_agitacion_retraso_psicomotor.txt",
+      "prompt_text": "Tengo este tweet relacionado con un síntoma de depresión:\n\n\"Quiero ordenar mi habitación sobre todo el cajón de mi tocador pero este letargo de estos días me lo impide\"\n\nGenera 28 oraciones en español con el sentimiento completamente opuesto: que expresen actividad física normal, agilidad, ganas de moverse y productividad en el día a día. Usa un estilo informal y natural, como si fueran publicaciones reales en redes sociales. Varía la longitud. No uses numeración, solo escribe una oración por línea.",
+      "loaded_at": "2026-05-24T20:34:16.486742",
+      "char_count": 504
+    },
+    {
+      "class_id": 6,
+      "class_name": "trastorno_sueno",
+      "class_label": "Trastorno del sueño",
+      "phq9_item": "Problemas para dormir o dormir demasiado",
+      "prompt_file": "prompts\\clase_6_trastorno_sueno.txt",
+      "prompt_text": "Tengo este tweet relacionado con un síntoma de depresión:\n\n\"Después me dices que tengo el sueño alterado\"\n\nGenera 28 oraciones en español con el sentimiento completamente opuesto: que expresen buen descanso, sueño reparador, rutinas nocturnas saludables y levantarse con energía. Usa un estilo informal y natural, como si fueran publicaciones reales en redes sociales. Varía la longitud. No uses numeración, solo escribe una oración por línea.",
+      "loaded_at": "2026-05-24T20:34:16.495734",
+      "char_count": 443
+    },
+    {
+      "class_id": 7,
+      "class_name": "tendencias_suicidas",
+      "class_label": "Tendencias suicidas",
+      "phq9_item": "Pensamientos de hacerse daño o de suicidio",
+      "prompt_file": "prompts\\clase_7_tendencias_suicidas.txt",
+      "prompt_text": "Tengo este tweet relacionado con un síntoma de depresión:\n\n\"No quiero quiero suicidarme sobre la taza\"\n\nGenera 28 oraciones en español con el sentimiento completamente opuesto: que expresen ganas de vivir, planes de futuro, ilusión por la vida y bienestar emocional. Usa un estilo informal y natural, como si fueran publicaciones reales en redes sociales. Varía la longitud. No uses numeración, solo escribe una oración por línea.",
+      "loaded_at": "2026-05-24T20:34:16.503747",
+      "char_count": 430
+    },
+    {
+      "class_id": 8,
+      "class_name": "trastorno_peso",
+      "class_label": "Trastorno de peso / Apetito",
+      "phq9_item": "Poco apetito o comer en exceso",
+      "prompt_file": "prompts\\clase_8_trastorno_peso.txt",
+      "prompt_text": "Tengo este tweet relacionado con un síntoma de depresión:\n\n\"No tengo ganas de comer nada hasta la hora del desayuno\"\n\nGenera 28 oraciones en español con el sentimiento completamente opuesto: que expresen apetito saludable, disfrute de la comida, hábitos alimenticios normales y relación positiva con el cuerpo. Usa un estilo informal y natural, como si fueran publicaciones reales en redes sociales. Varía la longitud. No uses numeración, solo escribe una oración por línea.",
+      "loaded_at": "2026-05-24T20:34:16.512754",
+      "char_count": 474
+    }
+  ]
+}

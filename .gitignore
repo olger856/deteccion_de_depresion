@@ -1,0 +1,11 @@
+env2/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+*.safetensors
+*.h5
+*.pkl
+*.npy

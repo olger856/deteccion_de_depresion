@@ -1,0 +1,51 @@
+2026-05-24 20:34:11 | INFO     | setup_logger              | Logger inicializado. Log guardado en: logs\pipeline_20260524_203411.log
+2026-05-24 20:34:16 | INFO     | load_all_prompts          | Cargando prompts desde: D:\2025\2026-1\investigacion\retraduccion\investigación\PASO 3\Promt_normal\prompts
+2026-05-24 20:34:16 | INFO     | load_all_prompts          | [Clase 0] 'disminucion_capacidad_pensar' — 468 caracteres
+2026-05-24 20:34:16 | INFO     | load_all_prompts          | [Clase 1] 'sentimientos_inutilidad' — 462 caracteres
+2026-05-24 20:34:16 | INFO     | load_all_prompts          | [Clase 2] 'perder_interes_placer' — 450 caracteres
+2026-05-24 20:34:16 | INFO     | load_all_prompts          | [Clase 3] 'perdida_energia' — 436 caracteres
+2026-05-24 20:34:16 | INFO     | load_all_prompts          | [Clase 4] 'mal_humor' — 476 caracteres
+2026-05-24 20:34:16 | INFO     | load_all_prompts          | [Clase 5] 'agitacion_retraso_psicomotor' — 504 caracteres
+2026-05-24 20:34:16 | INFO     | load_all_prompts          | [Clase 6] 'trastorno_sueno' — 443 caracteres
+2026-05-24 20:34:16 | INFO     | load_all_prompts          | [Clase 7] 'tendencias_suicidas' — 430 caracteres
+2026-05-24 20:34:16 | INFO     | load_all_prompts          | [Clase 8] 'trastorno_peso' — 474 caracteres
+2026-05-24 20:34:16 | INFO     | load_all_prompts          | Total de prompts cargados: 9/9
+2026-05-24 20:34:16 | INFO     | save_prompts_manifest     | Manifiesto de prompts guardado en: data\raw\prompts_manifest_20260524_203416.json
+2026-05-24 20:34:28 | INFO     | _init_client              | Cliente DeepSeek inicializado. Modelo: deepseek-chat
+2026-05-24 20:36:40 | INFO     | generate_with_retry       | Generando Clase 0: 'disminucion_capacidad_pensar'
+2026-05-24 20:36:47 | INFO     | generate_with_retry       |   OK Clase 0 — 28 muestras en 7.4s
+2026-05-24 20:36:49 | INFO     | generate_with_retry       | Generando Clase 1: 'sentimientos_inutilidad'
+2026-05-24 20:36:58 | INFO     | generate_with_retry       |   OK Clase 1 — 28 muestras en 9.0s
+2026-05-24 20:37:00 | INFO     | generate_with_retry       | Generando Clase 2: 'perder_interes_placer'
+2026-05-24 20:37:08 | INFO     | generate_with_retry       |   OK Clase 2 — 28 muestras en 8.2s
+2026-05-24 20:37:10 | INFO     | generate_with_retry       | Generando Clase 3: 'perdida_energia'
+2026-05-24 20:37:19 | INFO     | generate_with_retry       |   OK Clase 3 — 28 muestras en 8.6s
+2026-05-24 20:37:21 | INFO     | generate_with_retry       | Generando Clase 4: 'mal_humor'
+2026-05-24 20:37:28 | INFO     | generate_with_retry       |   OK Clase 4 — 28 muestras en 7.0s
+2026-05-24 20:37:30 | INFO     | generate_with_retry       | Generando Clase 5: 'agitacion_retraso_psicomotor'
+2026-05-24 20:37:38 | INFO     | generate_with_retry       |   OK Clase 5 — 28 muestras en 8.2s
+2026-05-24 20:37:40 | INFO     | generate_with_retry       | Generando Clase 6: 'trastorno_sueno'
+2026-05-24 20:37:48 | INFO     | generate_with_retry       |   OK Clase 6 — 28 muestras en 7.8s
+2026-05-24 20:37:50 | INFO     | generate_with_retry       | Generando Clase 7: 'tendencias_suicidas'
+2026-05-24 20:37:58 | INFO     | generate_with_retry       |   OK Clase 7 — 28 muestras en 8.4s
+2026-05-24 20:38:00 | INFO     | generate_with_retry       | Generando Clase 8: 'trastorno_peso'
+2026-05-24 20:38:09 | INFO     | generate_with_retry       |   OK Clase 8 — 28 muestras en 8.4s
+2026-05-24 20:38:30 | INFO     | consolidate_results       | Dataset consolidado: 252 muestras totales en 9 clases
+2026-05-24 20:38:40 | INFO     | remove_duplicates         | Duplicados exactos eliminados: 0
+2026-05-24 20:38:40 | INFO     | remove_duplicates         | Deduplicación completa: 252 → 252 muestras (0 eliminadas)
+2026-05-24 20:39:12 | INFO     | validate_dataset          |   ✓ Clase 0: 28 muestras
+2026-05-24 20:39:12 | INFO     | validate_dataset          |   ✓ Clase 1: 28 muestras
+2026-05-24 20:39:12 | INFO     | validate_dataset          |   ✓ Clase 2: 28 muestras
+2026-05-24 20:39:12 | INFO     | validate_dataset          |   ✓ Clase 3: 28 muestras
+2026-05-24 20:39:12 | INFO     | validate_dataset          |   ✓ Clase 4: 28 muestras
+2026-05-24 20:39:12 | INFO     | validate_dataset          |   ✓ Clase 5: 28 muestras
+2026-05-24 20:39:12 | INFO     | validate_dataset          |   ✓ Clase 6: 28 muestras
+2026-05-24 20:39:12 | INFO     | validate_dataset          |   ✓ Clase 7: 28 muestras
+2026-05-24 20:39:12 | INFO     | validate_dataset          |   ✓ Clase 8: 28 muestras
+2026-05-24 20:39:12 | INFO     | validate_dataset          | 
+Validación del dataset: PASSED ✓
+2026-05-24 20:39:12 | INFO     | validate_dataset          |   Total muestras: 252
+2026-05-24 20:39:12 | INFO     | validate_dataset          |   Clases cubiertas: 9/9
+2026-05-24 20:39:21 | INFO     | export_dataset            | CSV exportado: dataset_final_20260524_203921.csv
+2026-05-24 20:39:21 | INFO     | export_dataset            | JSON exportado: dataset_final_20260524_203921.json
+2026-05-24 20:39:21 | INFO     | export_dataset            | Reporte de validación guardado: validation_report_20260524_203921.json

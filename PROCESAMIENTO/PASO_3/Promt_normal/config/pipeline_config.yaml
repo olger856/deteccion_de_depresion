@@ -1,0 +1,94 @@
+# ============================================================
+# Configuración del Pipeline — PHQ-9 Datos Sintéticos
+# Proveedor: DeepSeek
+# ============================================================
+
+model:
+  provider: "deepseek"
+  name: "deepseek-chat"
+  temperature: 0.85
+  top_p: 0.95
+  max_tokens: 4096
+  seed: 42
+
+generation:
+  samples_per_class: 28
+  max_retries: 3
+  retry_delay: 5
+  api_delay: 2
+
+classes:
+  - id: 0
+    name: "disminucion_capacidad_pensar"
+    label: "Disminución de la capacidad para pensar"
+    prompt_file: "clase_0_disminucion_capacidad_pensar.txt"
+    phq9_item: "Dificultad para concentrarse"
+
+  - id: 1
+    name: "sentimientos_inutilidad"
+    label: "Sentimientos de inutilidad"
+    prompt_file: "clase_1_sentimientos_inutilidad.txt"
+    phq9_item: "Sentimientos de inutilidad o culpa excesiva"
+
+  - id: 2
+    name: "perder_interes_placer"
+    label: "Perder interés o placer en actividades"
+    prompt_file: "clase_2_perder_interes_placer.txt"
+    phq9_item: "Poco interés o placer en hacer cosas"
+
+  - id: 3
+    name: "perdida_energia"
+    label: "Pérdida de energía"
+    prompt_file: "clase_3_perdida_energia.txt"
+    phq9_item: "Cansancio o poca energía"
+
+  - id: 4
+    name: "mal_humor"
+    label: "Mal humor / Disforia"
+    prompt_file: "clase_4_mal_humor.txt"
+    phq9_item: "Sentirse deprimido o sin esperanza"
+
+  - id: 5
+    name: "agitacion_retraso_psicomotor"
+    label: "Agitación o retraso psicomotor"
+    prompt_file: "clase_5_agitacion_retraso_psicomotor.txt"
+    phq9_item: "Moverse o hablar tan despacio que los demás lo notan"
+
+  - id: 6
+    name: "trastorno_sueno"
+    label: "Trastorno del sueño"
+    prompt_file: "clase_6_trastorno_sueno.txt"
+    phq9_item: "Problemas para dormir o dormir demasiado"
+
+  - id: 7
+    name: "tendencias_suicidas"
+    label: "Tendencias suicidas"
+    prompt_file: "clase_7_tendencias_suicidas.txt"
+    phq9_item: "Pensamientos de hacerse daño o de suicidio"
+
+  - id: 8
+    name: "trastorno_peso"
+    label: "Trastorno de peso / Apetito"
+    prompt_file: "clase_8_trastorno_peso.txt"
+    phq9_item: "Poco apetito o comer en exceso"
+
+paths:
+  prompts_dir: "prompts"
+  raw_output_dir: "data/raw"
+  processed_dir: "data/processed"
+  final_dir: "data/final"
+  logs_dir: "logs"
+
+validation:
+  min_samples_per_class: 20
+  min_sample_length: 10
+  max_sample_length: 500
+  remove_exact_duplicates: true
+  remove_near_duplicates: false
+  near_duplicate_threshold: 0.95
+
+experiment:
+  name: "synthetic_phq9_normal_class_v1"
+  description: "Generación de datos sintéticos para la clase Normal en clasificador PHQ-9"
+  author: "Herber - UPEU Juliaca"
+  dataset_version: "1.0.0"

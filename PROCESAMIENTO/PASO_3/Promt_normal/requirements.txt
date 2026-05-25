@@ -1,0 +1,11 @@
+# requirements.txt — PHQ-9 Pipeline con DeepSeek
+# Instalar con: pip install -r requirements.txt
+
+openai>=1.50.0          # Cliente para DeepSeek (compatible con OpenAI)
+pandas>=2.1.0           # Manejo del dataset
+PyYAML>=6.0.1           # Leer configuración YAML
+python-dotenv>=1.0.0    # Cargar API key desde .env
+tqdm>=4.66.0            # Barra de progreso
+matplotlib>=3.8.0       # Gráfico de distribución
+seaborn>=0.13.0         # Estilos de gráfico
+jupyterlab>=4.0.0       # Entorno Jupyter

@@ -1,0 +1,99 @@
+{
+  "experiment": {
+    "name": "synthetic_phq9_normal_class_v1",
+    "description": "Generación de datos sintéticos para la clase Normal en clasificador PHQ-9",
+    "author": "Herber - UPEU Juliaca",
+    "dataset_version": "1.0.0"
+  },
+  "model_config": {
+    "provider": "deepseek",
+    "name": "deepseek-chat",
+    "temperature": 0.85,
+    "top_p": 0.95,
+    "seed": 42,
+    "max_tokens": 4096
+  },
+  "generation_summary": [
+    {
+      "class_id": 0,
+      "class_name": "disminucion_capacidad_pensar",
+      "samples_generated": 28,
+      "api_attempts": 1,
+      "generation_time_sec": 7.37,
+      "success": true,
+      "error": null
+    },
+    {
+      "class_id": 1,
+      "class_name": "sentimientos_inutilidad",
+      "samples_generated": 28,
+      "api_attempts": 1,
+      "generation_time_sec": 9.0,
+      "success": true,
+      "error": null
+    },
+    {
+      "class_id": 2,
+      "class_name": "perder_interes_placer",
+      "samples_generated": 28,
+      "api_attempts": 1,
+      "generation_time_sec": 8.18,
+      "success": true,
+      "error": null
+    },
+    {
+      "class_id": 3,
+      "class_name": "perdida_energia",
+      "samples_generated": 28,
+      "api_attempts": 1,
+      "generation_time_sec": 8.65,
+      "success": true,
+      "error": null
+    },
+    {
+      "class_id": 4,
+      "class_name": "mal_humor",
+      "samples_generated": 28,
+      "api_attempts": 1,
+      "generation_time_sec": 7.03,
+      "success": true,
+      "error": null
+    },
+    {
+      "class_id": 5,
+      "class_name": "agitacion_retraso_psicomotor",
+      "samples_generated": 28,
+      "api_attempts": 1,
+      "generation_time_sec": 8.23,
+      "success": true,
+      "error": null
+    },
+    {
+      "class_id": 6,
+      "class_name": "trastorno_sueno",
+      "samples_generated": 28,
+      "api_attempts": 1,
+      "generation_time_sec": 7.75,
+      "success": true,
+      "error": null
+    },
+    {
+      "class_id": 7,
+      "class_name": "tendencias_suicidas",
+      "samples_generated": 28,
+      "api_attempts": 1,
+      "generation_time_sec": 8.4,
+      "success": true,
+      "error": null
+    },
+    {
+      "class_id": 8,
+      "class_name": "trastorno_peso",
+      "samples_generated": 28,
+      "api_attempts": 1,
+      "generation_time_sec": 8.38,
+      "success": true,
+      "error": null
+    }
+  ]
+}

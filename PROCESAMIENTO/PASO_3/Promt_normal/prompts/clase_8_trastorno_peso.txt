@@ -1,0 +1,5 @@
+Tengo este tweet relacionado con un síntoma de depresión:
+
+"No tengo ganas de comer nada hasta la hora del desayuno"
+
+Genera 28 oraciones en español con el sentimiento completamente opuesto: que expresen apetito saludable, disfrute de la comida, hábitos alimenticios normales y relación positiva con el cuerpo. Usa un estilo informal y natural, como si fueran publicaciones reales en redes sociales. Varía la longitud. No uses numeración, solo escribe una oración por línea.
